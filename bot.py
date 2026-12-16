@@ -13,11 +13,6 @@ from telegram.ext import (
     ContextTypes, filters
 )
 
-# ============================================================
-# DIGITAL STORE SHOP BOT
-# Configure BOT_TOKEN and ADMIN_ID in your hosting Environment.
-# ============================================================
-
 BOT_TOKEN = os.getenv("BOT_TOKEN", "PUT_BOT_TOKEN_HERE")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "123456789"))
 DB_PATH = os.getenv("DB_PATH", "shop.db")
